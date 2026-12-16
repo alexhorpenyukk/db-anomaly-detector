@@ -1,0 +1,21 @@
+# Секрети — ніколи не комітьте .env
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Артефакти, що генеруються (регенеруються через `python main.py` / `python ml_models.py`)
+models/
+anomaly_report.html
+ml_results.png
+time_series_analysis.png
+
+# OS
+.DS_Store
+
+# Розкоментуйте, якщо CSV містить реальні/чутливі дані, а не синтетичні демо-дані
+# database_audit_logs.csv
